@@ -6,3 +6,5 @@ A simple system for managing student information.
 - Manage student records.
 - Organize student information.
 - Easy to use.
+## Project Status
+Currently under development.
